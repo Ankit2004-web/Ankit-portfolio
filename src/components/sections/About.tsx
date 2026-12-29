@@ -54,6 +54,7 @@ export function About() {
                   <ProfileAvatar size="lg" className="mb-6" />
                   <h3 className="text-2xl font-bold mb-2">{profile.site.name}</h3>
                   <p className="text-muted text-center">{profile.about.role}</p>
+                  <p className="mt-2 text-sm font-medium text-primary">{profile.experience[0].period}</p>
                   <p className="text-sm text-muted mt-2">{profile.site.location}</p>
                 </div>
               </div>

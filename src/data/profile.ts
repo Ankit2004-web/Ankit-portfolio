@@ -45,7 +45,7 @@ export const profile = {
     {
       company: 'Newmark',
       role: 'IT Associate Trainee',
-      period: 'May 2026 – Present',
+      period: 'May 2026 – Dec 2026',
       location: 'Hyderabad, Telangana, India',
       responsibilities: [
         'Develop enterprise web applications',
