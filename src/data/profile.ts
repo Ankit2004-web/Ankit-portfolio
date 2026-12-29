@@ -106,7 +106,7 @@ export const profile = {
       featured: true,
       isPrivate: true,
       githubRepoSlug: 'Workforce-Intelligence-Attendance-Management-System',
-      liveUrl: 'https://niia-26-wfi.azurewebsites.net/',
+      liveUrl: 'https://wfims-web.onrender.com',
       gradient: 'from-blue-600 via-indigo-600 to-purple-700',
       icon: 'users' as const,
       logo: '/image/wfims-logo.png',
