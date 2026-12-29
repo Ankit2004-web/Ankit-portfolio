@@ -8,7 +8,7 @@ export const profile = {
     initials: 'AB',
     title: 'Software Engineer | Full Stack Developer',
     description:
-      'I build software you can open. At Newmark that means tools a team uses every day. Alongside it, a private birthday in one link, and a messenger that keeps every chat encrypted. React, .NET, Next.js, and Python.',
+      'Open to work. I completed an internship at Newmark on 31 December 2026, where I built enterprise software a team uses every day. I also ship products you can open: a private birthday in one link, and a messenger that keeps every chat encrypted. React, .NET, Next.js, and Python.',
     location: 'Hyderabad, Telangana, India',
     email: 'imankit.biswas@gmail.com',
     phone: '+91 7864939820',
@@ -31,12 +31,12 @@ export const profile = {
   ],
 
   about: {
-    heading: 'Enterprise work, and products you can open',
-    subheading: 'Internship software at Newmark, plus Velune, CipherLink, and hardware you can see.',
+    heading: 'Open to work',
+    subheading: 'I completed my internship at Newmark on 31 December 2026. The work includes WFIMS, plus Velune, CipherLink, and hardware you can see.',
     paragraphs: [
-      'I am a passionate Full Stack Developer and Software Engineer currently working as an IT Associate Trainee at Newmark. I specialize in building scalable enterprise web applications using React, ASP.NET Core, SQL Server, and modern cloud technologies.',
+      'I am a full stack developer, open to new roles after completing my internship as an IT Associate Trainee at Newmark. I build enterprise web applications with React, ASP.NET Core, SQL Server, and modern cloud tools.',
       'I enjoy solving real-world business problems through clean architecture, efficient backend systems, and intuitive user interfaces. I am constantly learning new technologies and improving my skills to build high-quality software that creates real impact.',
-      'Alongside the internship I ship my own work: Velune, a private birthday opened from one link, CipherLink, a messenger that stores chats as ciphertext, and an Arduino alarm that notices when a driver stops blinking.',
+      'Alongside the internship I shipped my own work: Velune, a private birthday opened from one link, CipherLink, a messenger that stores chats as ciphertext, and an Arduino alarm that notices when a driver stops blinking.',
     ],
     role: 'IT Associate Trainee at Newmark',
   },
@@ -45,7 +45,7 @@ export const profile = {
     {
       company: 'Newmark',
       role: 'IT Associate Trainee',
-      period: 'May 2026 – Dec 2026',
+      period: 'May 2026 – 31 Dec 2026',
       location: 'Hyderabad, Telangana, India',
       responsibilities: [
         'Develop enterprise web applications',
@@ -92,7 +92,7 @@ export const profile = {
       id: 'wfims',
       title: 'Workforce Intelligence & Management System (WFIMS)',
       description:
-        'Workforce platform built during my internship at Newmark. Teams manage employees, attendance, and leave in one place, with role-based access, live analytics, notifications, and reports ready for day-to-day operations.',
+        'I built this workforce platform during my internship at Newmark, completed on 31 December 2026. Teams manage employees, attendance, and leave in one place, with role-based access, live analytics, notifications, and reports for everyday work. I am open to new roles.',
       techStack: [
         'React',
         'TypeScript',
